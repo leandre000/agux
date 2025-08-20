@@ -3,8 +3,8 @@
   "main": "expo-router/entry",
   "version": "1.0.0",
   "scripts": {
-    "start": "expo start",
-    "dev": "expo start",
+    "start": "node init && expo start",
+    "dev": "node init && expo start",
     "android": "expo run:android",
     "ios": "expo run:ios",
     "web": "expo start --web",
@@ -14,9 +14,9 @@
     "reset-project": "node ./scripts/reset-project.js",
     "deploy-production": "node ./scripts/deploy-production.js",
     "prebuild": "expo prebuild",
-    "build:android": "eas build -p android",
-    "build:ios": "eas build -p ios",
-    "build:web": "expo build:web"
+    "build:android": "node init && eas build -p android",
+    "build:ios": "node init && eas build -p ios",
+    "build:web": "node init && expo build:web"
   },
   "dependencies": {
     "@expo/vector-icons": "^14.1.0",
